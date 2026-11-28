@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T14:45:58.716864+00:00",
+  "generated_at": "2026-11-28T13:56:59.587153+00:00",
   "offres": [
     {
       "id": "demo-1",
@@ -38854,6 +38854,154 @@
       "apply_url": "https://www.apecita.com/offres/281534",
       "sector_id": "maintenance_industrielle",
       "sector_label": "Maintenance industrielle"
+    },
+    {
+      "id": "6b0a0f7bdfc2c41b753ed606",
+      "partner_label": "France Travail",
+      "title": "ALTERNANCE - Étude/Qualification de systèmes d'acquisition pour essai mécanique -  Thermodynamique F/H",
+      "description": "Cette année, soyez l'un des 6500 alternants à rejoindre le Groupe EDF !90% des étudiants recommandent l'entreprise à l'issue de leur alternance ou de leur stage. Découvrez en images nos orientations et nos valeurs sur la chaîne YouTube EDF : https://www.youtube.com/user/EDFCommunitymanager  Votre environnement Dans ce contexte, notre unité EDF DTG propose pour son service Centre d'Étanchéité et d'Auscultation du Nucléaire (CEAN) une alternance.Le Centre d'Étanchéité et d'Auscultation du Nucléaire a pour mission historique de vérifier l'étanchéité des Bâtiments Réacteur et de contrôler le comportement mécanique des enceintes de confinement nucléaire. Objectifs du contrat d'alternance  Le service réalise des essais spéciaux pour le compte du groupe EDF sur l'ensemble du parc nucléaire français. Ces essais permettent de démontrer la bonne étanchéité des enceintes de confinement en béton précontraint en testant sa résistance mécanique par un gonflage en air à 4bar. La finalité est de garantir l'intégrité du bâtiment.Pour le projet, nous souhaitons qualifier une centrale d'acquisition (multimètre + multiplexeur) pour répondre aux besoins industriels dans le cadre de notre veille technologique.Vos missions principales seront donc : Définir un protocole de qualification et conduire des essais pour vérifier la non-régression de ce nouvel outil par rapport à la solution actuelle. Une formalisation de ces résultats est impérative. Mise en place d'un protocole de communication entre cette centrale et nos logiciels qui devront être étudiées dans la continuité du projet. L'intégration de ce nouvel équipement en « chariots » est envisageable dans un second temps (cahier des charges + réception chez fournisseur).L'alternant pourra également être amené à contribuer à d'autres activités cœur de métier (études de comparaisons entre capteurs, essais spécifiques sur capteurs.). Découvrez également les activités de la Division Technique Général d'EDF sur la chaine Youtube EDF : Présentation des activités d'EDF DTGVotre profil    A la rentrée 2027, vous serez en IUT mesures physiques St Etienne de préférence pour préparer un BUT 2+3 parcours MAE.  Durée du contrat : 2 ans Rémunération : Pourcentage du SMIC selon votre âge et votre niveau d'étude (grille interne à EDF) Lieu : 12 rue St-Sidoine, 69003 LYON 03   Nous recherchons les compétences et qualités suivantes pour ce posteFortes compétences en mesure physiqueNotions de thermodynamiqueAptitudes dans le développement d'outils pour le traitement de donnéesAisance dans la communication orale et écriteCuriosité techniqueCapacité et rapidité d'apprentissageOuverture d'esprit, curiosité et autonomieFlexibilité et Force de proposition  Ce qu'EDF peut vous offrirAide au logement (si besoin de déménager pour votre alternance)7 aller-retours en transports en commun pris en charge par l'entreprise pour retour à votre domicile familialAide aux transports en commun remboursés à hauteur de 70%Restaurant d'entrepriseIntéressement abondé si placementMutuelle gratuiteAccès au CE  Pour candidater votre CVune lettre de motivationvos bulletins de notes des deux dernières années.  Vous pouvez retrouver nos alternants :En podcast En vidéo   Dans le groupe EDF accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.",
+      "target_diploma": null,
+      "rome_codes": [
+        "H1206"
+      ],
+      "created_at": null,
+      "company_name": "ELECTRICITE DE FRANCE",
+      "address": "69001 Lyon 1er Arrondissement",
+      "contract_type": [
+        "Apprentissage"
+      ],
+      "contract_start": null,
+      "apply_url": "https://www.talents-handicap.com/689-edf/350346-alternance-etude-qualification-de-systemes-d-acquisition-pour-essai-mecanique-thermodynamique-f-h?src=FranceTravail",
+      "sector_id": "industrie_scientifique",
+      "sector_label": "Industrie scientifique / R&D"
+    },
+    {
+      "id": "6b0a0f76dfc2c41b753ed4df",
+      "partner_label": "France Travail",
+      "title": "Agent / Agente de maintenance industrielle",
+      "description": "Vous souhaitez vous former sur le métier d'Agent / Technicien de maintenance (h/f), nous vous proposons un parcours de formation de 315 h (dont 210 h en centre de formation) dans le cadre d'un parcours POE (Période Opérationnelle à l'Emploi) suivi d'un contrat de professionnalisation d'un an.\n\nRattaché au Responsable de Maintenance, vous réalisez les interventions de maintenance préventive et curative sur les installations couvertes par le service.\n\nMissions principales :\n\nMaintenance et entretien\n- Suivre et respecter le plan de maintenance et le planning d'interventions\n- Monter, Installer, entretenir et surveiller les équipements\n- Effectuer les interventions de maintenance préventive\n- Intervenir rapidement en cas de panne\n- Effectuer les réparations curatives pour éviter que la panne ne se reproduise\n- Contrôler le fonctionnement après l'intervention\n- Renseigner le supports pour la traçabilité\n- Participer à l'inventaire annuel des marchandises.....\n\nCette formation s'adresse idéalement à des candidats avec des compétences en mécanique, électricité ou des personnes dotées d'une forte aptitude au bricolage (polyvalence, habileté manuelle et sens de la réparation), à des professionnels issus du secteur de l'industrie ou justifiant d'une expérience en maintenance de premier niveau.",
+      "target_diploma": null,
+      "rome_codes": [
+        "I1304"
+      ],
+      "created_at": null,
+      "company_name": null,
+      "address": "09250 Luzenac",
+      "contract_type": [
+        "Professionnalisation"
+      ],
+      "contract_start": null,
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/216YHVR",
+      "sector_id": "maintenance_industrielle",
+      "sector_label": "Maintenance industrielle"
+    },
+    {
+      "id": "6b0a0f77dfc2c41b753ed54a",
+      "partner_label": "France Travail",
+      "title": "Alternant(e) en Maintenance Industrielle (H/F)",
+      "description": "Nous recrutons notre Alternant(e) en Maintenance Industrielle (F/H). \n\nRattaché(e) au Responsable Maintenance, vous participerez activement au bon fonctionnement de nos installations et serez en charge des missions suivantes :\n\n- Assurer le suivi rigoureux de vos activités via notre logiciel de GMAO (saisie des comptes-rendus, gestion du stock de pièces détachées),\n- Se familiariser avec les normes de sécurité et les réglementations en vigueur pour garantir un environnement de travail sûr,\n- Identifier et analyser la cause des pannes et déterminer les actions à mener,\n- Réaliser les visites d'inspection et les opérations de maintenance planifiées (vidanges, graissage, contrôle d'usure) pour éviter les arrêts de production et assurer la sécurité des équipements,\n- Être force de proposition sur les améliorations à apporter pour faire évoluer nos pratiques en termes de sécurité, qualité et productivité.\n\nProfil recherché :\n- Vous préparez une formation type BTS en Maintenance Industrielle/Mécaniques et Automatismes Industriels, ou équivalent\n- Rigoureux(se), méthodique et doté(e) d'un bon esprit d'équipe\n- Capable de travailler de manière précise, en respectant les normes de sécurité et les procédures de maintenance\n\nAutres informations :\nLocalisation : Mercurol Veaunes (26600)\nContrat : Alternance\nDébut : dès que possible\nRémunération : légale selon âge et contrat\nAvantage : repas à la table d'hôtes, tarifs sur nos vins",
+      "target_diploma": null,
+      "rome_codes": [
+        "I1304"
+      ],
+      "created_at": null,
+      "company_name": "M CHAPOUTIER",
+      "address": "26600 Mercurol-Veaunes",
+      "contract_type": [
+        "Apprentissage"
+      ],
+      "contract_start": null,
+      "apply_url": "https://chapoutier-envrai-recrutement.fr/fr/recrutement/alternante-en-maintenance-industrielle-f-h/592309725/details",
+      "sector_id": "maintenance_industrielle",
+      "sector_label": "Maintenance industrielle"
+    },
+    {
+      "id": "6b0a0ca8dfc2c41b753ecff2",
+      "partner_label": "ATS_Hellowork",
+      "title": "Alternance - Technicien de maintenance industrielle F/H",
+      "description": "Nous recrutons en alternance un(e) technicien de maintenance industrielle F/H pour intervenir au sein de l'UNV (usine d'alimentation animale) située à Bonsecours, près de Rouen.\nDes déplacements réguliers sont à prévoir sur le site de la SAVN, usine située à Saussay-la-Campagne, près d'Etrépagny et de Gisors (27).\n\nRattaché(e) au Responsable maintenance, vos missions principales sont les suivantes :\n\n- Effectuer la maintenance préventive et corrective d’équipements / d’installations électriques et mécaniques,\n- Localiser et diagnostiquer les pannes et proposer des solutions appropriées,\n- Mettre en place des installations neuves ou les remettre en état, aux normes des installations dans les domaines techniques tels que : pneumatique, hydraulique, électrique, mécaniques, chaudronnerie, serrurerie,\n- Renseigner les supports de suivi d’intervention (papier et informatique GMAO).",
+      "target_diploma": null,
+      "rome_codes": [
+        "I1304"
+      ],
+      "created_at": null,
+      "company_name": "SOCIETE COOPERATIVE AGRICOLE NATUP",
+      "address": "76240 Bonsecours",
+      "contract_type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "contract_start": null,
+      "apply_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b0a0ca8dfc2c41b753ecff2/alternance-technicien-de-maintenance-industrielle-f-h",
+      "sector_id": "maintenance_industrielle",
+      "sector_label": "Maintenance industrielle"
+    },
+    {
+      "id": "6b0a0f76dfc2c41b753ed4dd",
+      "partner_label": "France Travail",
+      "title": "Chargé Logistique en alternance (H/F)",
+      "description": "Nous recherchons, pour le site de Saint Désirat, un(e) alternant(e) en apprentissage pour une durée de 12 à 36 mois.\nVous intégrerez une équipe dynamique de 10 personnes et serez progressivement formé(e) aux différentes missions liées à la supply chain.\nVos missions :\nEncadré(e) et accompagné(e) au quotidien, vous interviendrez sur les missions suivantes :\n\nMission 1 : Planification et relations clients sur plusieurs clients dont la demande est sporadique pour à terme gérer un gros client\n\nSuivre la réalisation du programme de livraison client en gérant les alertes et en assurant le suivi du transport et de la livraison des pièces ;\nAnalyser, comprendre et anticiper les besoins des clients en garantissant le respect des volumes et mix clients par rapport au contrat et les dénoncer au besoin ;\nMesurer la performance de livraison des clients (internes et externes) et proposer des plans d'actions d'amélioration ;\nS'assurer que les réclamations logistiques éventuelles des clients soient justifiées et non contestables par une analyse robuste et garantir que les coûts imputables soient transmis au responsable Supply Chain et aux contrôleurs de gestion, suivre le processus complet avec le Commerce pour fournir visibilité et prévisions et corriger le problème afin de garantir aucune récidive ;\nCollaborer avec la production pour maintenir les stocks au niveau optimum et par des révisions régulières des paramètres MRP (Material Requirement Planning) dans SAP et le chalenge des conditions de livraison et couvertures de stock associées ;\nCoordonner avec les expéditions les flux de retour d'emballages vides en lien avec les besoins usines ;\nDévelopper, mettre en oeuvre et évaluer les processus standard pour la livraison des produits finis aux clients ;\nDéfinir et optimiser la collecte et l'échange de données et assurer l'intégrité des données dans les systèmes (EDI + Master Data) avec les intervenants relatifs ;\nPiloter le processus de résolution de réclamations clients (8D), en assurant la robustesse de la résolution des problèmes ;\nTravailler avec les équipes transverses sur les nouveaux projets logistiques, fournir les données d'entrées au cours des phases d'avant-projet, concevoir et mettre en place les Supply Chains ;\nCoordonner les fins de vies afin de minimiser les produits obsolètes avec les différents services de l'usine et le commerce, recharger les coûts d'obsolescence au client ;\nAssurer la mise à jour de toute documentation de gestion avec les clients ;\nDévelopper et mettre en oeuvre des processus et travailler avec les clients et les usines sur des initiatives d'amélioration continue ;\n\nMission 2 : Amélioration layout externe\nAménagement du layout (zones stockage, TPA (truck préparation area), espace training caristes\nCalcul de l'espace de stockage en fonction de la demande, taille/qté packaging, optimisation des flux\nPour préparer les camions avec de l'avance et ensuite mettre en place un système d'alerte au niveau stock MIN,\n\nProfil recherché : \n- Étudiant(e) en Licence ou Master Logistique ou Ecole d'ingénieur\n- À l'aise avec les outils informatiques notamment avec Excel\n- Capacité à apprendre rapidement, curieux(se), proactif(ve), rigoureux(se), et doté(e) d'un excellent esprit d'équipe\n- A l'aise en anglais tant à l'écrit qu'à l'oral\n\nCe que nous vous offrons :\n- Une montée en compétences progressive, sur des sujets concrets et structurants\n- Un environnement stimulant et bienveillant au sein d'un service stratégique\n- Une expérience professionnalisante",
+      "target_diploma": {
+        "european": "4",
+        "label": "Bac, Bac Pro, BP (Bac)"
+      },
+      "rome_codes": [
+        "N1301"
+      ],
+      "created_at": null,
+      "company_name": "STS COMPOSITES FRANCE",
+      "address": "07340 Saint-Désirat",
+      "contract_type": [
+        "Apprentissage"
+      ],
+      "contract_start": null,
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/216YRSK",
+      "sector_id": "supply_chain",
+      "sector_label": "Supply Chain"
+    },
+    {
+      "id": "6b0a0f78dfc2c41b753ed566",
+      "partner_label": "France Travail",
+      "title": "Alternant(e) Achats &amp; Supply Chain (H/F)",
+      "description": "Missions :\n1. Contrôle de Gestion Achats &amp; Pilotage de la Performance:\nAnalyse des dépenses\nCréation et suivi des KPIs\nSuivi budgétaire\n2. Audit et Conformité Fournisseurs\nÉvaluation des risques\nAudit process",
+      "target_diploma": null,
+      "rome_codes": [
+        "N1301"
+      ],
+      "created_at": null,
+      "company_name": null,
+      "address": "Avenue Jean Rieux 31400 Toulouse",
+      "contract_type": [
+        "Apprentissage"
+      ],
+      "contract_start": null,
+      "apply_url": "https://candidat.francetravail.fr/offres/recherche/detail/216YQBW",
+      "sector_id": "supply_chain",
+      "sector_label": "Supply Chain"
+    },
+    {
+      "id": "6b0a0c67dfc2c41b753ecf5f",
+      "partner_label": "Hellowork",
+      "title": "Conducteur de Cour H/F",
+      "description": "Nous sommes une agence généraliste (Industrie, Bâtiment, Logistique, Agroalimentaire, Tertiaire ; sur des niveaux débutants et/ou confirmés).  \nVotre agence Adwork's de JONZAC recherche pour l'un de ses clients spécialisé dans le domaine de la logistique un(e) CONDUCTEUR DE COUR H/F de jour ou de nuit  \n  \nVous serez amené à effectuer les tâches suivantes :  \n- Conduire et déplacer les véhicules dans la cour selon les missions  \n- Effectuer les mises en quai des semis et porteurs pour chargements et déchargements  \n- Effectuer les contrôles de sécurité (carburant, alarmes, température des frigos)  \n- Garantir le transfert d'informations entre le quai et l'exploitation des changements  \n- Informer en temps réel des anomalies auprès de sa hiérarchie  \n- Veiller au respect de la règlementation interne et externe (hygiène et sécurité)  \n- Connaître la règlementation routière, sociale des transports et sanitaire  \n  \nLes indispensables : CAP/BEP ou équivalent en transport, PERMIS B, PERMIS 26T/40T, FIMO et FCO à jour.  \n  \nLes + : Rigueur, autonomie, tact et diplomatie  \n  \nHoraires de travail : 39H/semaine- Du mardi au samedi en journée  \nLieu de mission : PONS (17)  \nRémunération : 12.80 EUR de jour (+avantages lors des horaires de nuit)  \nAvantage proposé: panier conducteur selon conditions  \nDébut de mission et durée : Dès que possible, évolutif sur le long terme  \n  \nLe travail en intérim chez Adwork's JONZAC c'est :  \n- Votre salaire brut est majoré de +10% IFM (indemnité de fin de mission) et de +10% ICP (indemnité compensatrice de congés payés)  \n- Possibilité d'ouvrir un Compte CET (compte épargne temps) qui majore vos IFM et/ou ICP de 5% supplémentaire  \n- Accès au FASTT qui vous permet d'obtenir une aide financière sur le logement, le crédit, la garde d'enfant, les formations...  \n- Si vous ne savez pas encore vers quel métier vous tourner, nous pouvons vous proposer diverses missions pour le découvrir ; nous sommes à l'écoute de tous profils  \n- Nous recherchons avant tout un savoir être (respect des horaires d'embauche et des consignes données lors de vos missions)",
+      "target_diploma": {
+        "european": "3",
+        "label": "CAP, BEP (Infrabac)"
+      },
+      "rome_codes": [
+        "N1301"
+      ],
+      "created_at": null,
+      "company_name": "ADWORK'S",
+      "address": "17800 Pons",
+      "contract_type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "contract_start": null,
+      "apply_url": "https://r.holeest.com/redirect?jd_token=ImU0wh&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85929603.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Blogistique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85929603",
+      "sector_id": "supply_chain",
+      "sector_label": "Supply Chain"
     }
   ]
 }
