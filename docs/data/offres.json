@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:59:00.487760+00:00",
+  "generated_at": "2026-11-30T16:39:08.358760+00:00",
   "offres": [
     {
       "id": "demo-1",
@@ -32471,7 +32471,7 @@
         "Professionnalisation"
       ],
       "contract_start": null,
-      "apply_url": "https://r.holeest.com/redirect?jd_token=GRhpbs&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F82986857.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bbtp%26utm_content%3Dfluxbonnealternance%26utm_term%3D82986857",
+      "apply_url": "https://r.holeest.com/redirect?jd_token=Jdxo2j&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F82986857.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bbtp%26utm_content%3Dfluxbonnealternance%26utm_term%3D82986857",
       "sector_id": "industrie_scientifique",
       "sector_label": "Industrie scientifique / R&D"
     },
@@ -39047,6 +39047,26 @@
       "apply_url": "https://r.holeest.com/redirect?jd_token=ISpWxk&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85957755.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bproduction%26utm_content%3Dfluxbonnealternance%26utm_term%3D85957755",
       "sector_id": "methode",
       "sector_label": "Méthodes / Industrialisation"
+    },
+    {
+      "id": "6b0d428fe33cb2468cfd2eaf",
+      "partner_label": "Veritone",
+      "title": "Technicien de maintenance H/F",
+      "description": "Vos missions\n\nVous souhaitez intégrer un groupe en pleine croissance, solide et pérenne, rejoignez la société LDC BOURGOGNE, 750 salariés, spécialisée dans l'abattage et la découpe de poulets. \"LDC BOURGOGNE\" est une filiale du groupe agroalimentaire LDC connu pour ses marques Loué, Le Gaulois, Maître Coq, Marie et Traditions d'Asie.\n\nRattaché(e) au Responsable du service Maintenance, vous assurez les missions suivantes : \r\n\r\n * Vous réalisez les activités de maintenance préventive.\r\n * Vous réalisez les activités de maintenance curative et corrective. Vous remettez l'outil de production à disposition du personnel et l'informer sur les consignes de maintenance 1er niveau.\r\n * Vous proposez les activités de maintenance améliorative et vous les réalisez.\r\n * Vous participez aux travaux neufs ou de rénovation.\r\nHoraires en 4*7.",
+      "target_diploma": null,
+      "rome_codes": [
+        "I1304"
+      ],
+      "created_at": null,
+      "company_name": "LDC BOURGOGNE",
+      "address": "71500 Branges",
+      "contract_type": [
+        "Apprentissage"
+      ],
+      "contract_start": null,
+      "apply_url": "https://www.aplitrak.com/?adid=TWFyaW5lLkFQVUxDRVRUSS4yMDAwNy4xMzY4MEBsZGMuYXBsaXRyYWsuY29t",
+      "sector_id": "maintenance_industrielle",
+      "sector_label": "Maintenance industrielle"
     }
   ]
 }
