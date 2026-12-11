@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:38:25.344442+00:00",
+  "generated_at": "2026-12-11T21:44:37.020117+00:00",
   "offres": [
     {
       "id": "demo-1",
@@ -39808,6 +39808,47 @@
       "apply_url": "https://joinus.saint-gobain.com/description?nPostingTargetId=332625&id=Q2FFK026203F3VBQBLO7V8M1O&LG=FR&languageSelect=FR&cType=JobBoard&sType=FranceTravail",
       "sector_id": "supply_chain",
       "sector_label": "Supply Chain"
+    },
+    {
+      "id": "6b1c32a10e90dac97d6dffe5",
+      "partner_label": "Talentplug",
+      "title": "Stagiaire Digitalisation des processus H/F",
+      "description": "Dans le cadre de notre développement, nous recherchons un(e) stagiaire de fin d'études pour accompagner nos équipes en tant que « Digitalisation des processus » en environnement nucléaire et réglementé.Vous serez intégré(e) à notre Siège de Genas (69) et accompagné(e) par la Responsable Méthodes.Au cours de votre stage, vous serez notamment amené(e) à :<br />\t\t\tAnalyser des processus actuels<br />\t\t<br />\t\t\tRecueillir les besoins et retours des équipes via des entretiens, ateliers ou observations.Cartographier les processus (ex. : schémas simples, diagrammes Mermaid, ou fiches descriptives).Identifier les acteurs, étapes, délais et outils utilisés actuellement.<br /><br /><br />\t\t<br />\t\t\tBenchmark des bonnes pratiques<br />\t\t<br />\t\t\tÉtudier les méthodologies de digitalisation (ex. : BPM, lean management).Analyser des cas d'usage similaires dans d'autres organisations (sans se limiter à des outils spécifiques).Synthétiser les tendances et enjeux liés à la digitalisation des processus.<br /><br /><br />\t\t<br />\t\t\tDocumentation et synthèse<br />\t\t<br />\t\t\tRédiger des fiches processus détaillées (objectifs, étapes, acteurs, durées, points bloquants).Créer une cartographie globale des processus analysés.Proposer une synthèse des besoins et des pistes d'amélioration (sans encore recommander d'outils).<br /><br /><br />\t\t<br />\t\t\tPréparation des prochaines étapes<br />\t\t<br />\t\t\tIdentifier les processus prioritaires à digitaliser (ex. : ceux qui sont les plus chronophages ou critiques).Lister les contraintes (réglementaires, techniques, humaines) à prendre en compte.<br /><br /><br />Pourquoi ce stage est fait pour toi ?Tu aimes décrypter des systèmes complexes et les rendre plus clairs.Tu es méthodique et tu aimes travailler sur des sujets transverses.Tu veux contribuer à des projets de transformation <br /> Vous êtes actuellement en dernière année d'école d'ingénieur ou de formation supérieure technique. Maîtrisez les outils bureautiques (Excel, PowerPoint, Word), avez une capacité à modéliser des processus (schémas simples, Mermaid, ou autres) et avez un intérêt pour les méthodes d'analyse (ex. : SWOT, 5M, diagramme d'Ishikawa).Savoir-être : Esprit d'analyse et de synthèse, curiosité pour comprendre les métiers et leurs enjeux, autonome et capacité à travailler en équipe",
+      "target_diploma": null,
+      "rome_codes": [
+        "H1402"
+      ],
+      "created_at": null,
+      "company_name": "VALIANCE",
+      "address": "8 Rue Joseph Nicephore Niepce 69740 Genas",
+      "contract_type": [
+        "Apprentissage"
+      ],
+      "contract_start": "2026-12-11T06:12:01.000Z",
+      "apply_url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=db00bf70-7823-461c-a651-d365bcceef3f",
+      "sector_id": "methode",
+      "sector_label": "Méthodes / Industrialisation"
+    },
+    {
+      "id": "6b1b2fa82520638729898ecd",
+      "partner_label": "Hellowork",
+      "title": "Opérateur de Fabrication H/F",
+      "description": "Votre mission\n\nVous aimez les gâteaux et le chocolat ?   \nVous avez déjà une expérience en industrie ou dans l'agroalimentaire ?  \nVous n'avez pas d'expérience mais souhaitez découvrir un nouveau métier ?  \nVous souhaitez vous engager dans une entreprise sur du long terme ?  \n\nCette mission est faite pour vous !   \n\nDurant votre mission, vous apprendrez à :\n\n- Préparer une pate à biscuit\n- Préparer le chocolat\n- Faire la maintenance de 1er niveau\n- Gérer la sécurité et l'ergonomie à votre poste\n- Gérer le contrôle qualité\n- Gérer les procédures d'hygiène alimentaire\n- Faire de l'amélioration continue\n\nVotre profil\n\nNous acceptons tous types de profils !  \n\nVous êtes disponible sur le long terme et acceptez les horaires en 2x8/ 3x8  \nVous êtes motivés et cherchez à développer vos compétences  \n\nL'expérience vous tente ? N'attendez plus, postulez ! \n\nA propos de nous\n\nVous cherchez un job pour quelques heures, quelques jours ou pour toujours ?  \n Un CDI ? Une formation pour préparer votre avenir ? Une alternance pour apprendre durablement un métier ? Chez Adecco, on sait que derrière chaque CV, il y a une vraie vie qui mérite un vrai job. Avec 850 agences partout en France, nos recruteurs sont là pour vous écouter, vous conseiller et vous aider à trouver l'emploi qui vous correspond vraiment. En agence ou via nos applications Adecco &amp; Moi et QAPA, vous gardez la main sur votre parcours, selon vos envies et les étapes de votre vie. Parce qu'un job, ce n'est pas seulement un contrat. C'est une expérience réelle, faite de rencontres, parfois un vrai tournant. Avec Adecco, vous bénéficiez d'un accompagnement personnalisé, d'avantages exclusifs et d'opportunités qui peuvent vraiment compter dans votre parcours. Intérim, CDD, CDI ou formation : à chacun sa voie, à chacun son rythme. Adecco, toujours à vos côtés !",
+      "target_diploma": null,
+      "rome_codes": [
+        "H1404"
+      ],
+      "created_at": null,
+      "company_name": "ADECCO FRANCE",
+      "address": "33600 Pessac",
+      "contract_type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "contract_start": "2026-12-09T22:00:00.000Z",
+      "apply_url": "https://r.holeest.com/redirect?jd_token=MaSR07&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86385698.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bproduction%26utm_content%3Dfluxbonnealternance%26utm_term%3D86385698",
+      "sector_id": "methode",
+      "sector_label": "Méthodes / Industrialisation"
     }
   ]
 }
