@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:56:44.435531+00:00",
+  "generated_at": "2026-12-16T15:50:39.880196+00:00",
   "offres": [
     {
       "id": "demo-1",
@@ -40061,6 +40061,29 @@
       "apply_url": "https://r.holeest.com/redirect?jd_token=Nc1Tl8&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86492803.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Btransport%26utm_content%3Dfluxbonnealternance%26utm_term%3D86492803",
       "sector_id": "supply_chain",
       "sector_label": "Supply Chain"
+    },
+    {
+      "id": "6b2258ed7fe9cac7248a7378",
+      "partner_label": "offres_emploi_lba",
+      "title": "Alternant Gestion des outillages et des Stocks Industriels H/F",
+      "description": "Ce que nous recherchons en priorité :\n\nun alternant issu d'une formation en maintenance industrielle, génie industriel ou logistique industrielle, doté d'une bonne compréhension de l'environnement industriel et désireux de développer ses compétences dans la gestion des pièces de rechange, des outillages et des approvisionnements.\n\nNous privilégions avant tout un profil à dominante maintenance industrielle, orienté vers la gestion technique des stocks et des approvisionnements, plutôt qu'un profil exclusivement axé logistique ou achats.\n\nVous évoluerez dans un cadre structuré et bienveillant, avec un accompagnement de proximité assuré par le Responsable Maintenance / Industrialisation et un travail transversal avec les équipes Maintenance, Industrialisation et Achats.\n\nVos missions :\n\n- Participer à la gestion des stocks industriels en assurant un suivi rigoureux des entrées et sorties de matériel.\n- Utiliser des logiciels de gestion pour optimiser les processus de stockage et de distribution.\n- Collaborer avec les équipes pour garantir une organisation efficace des outils et des stocks.\n- Assurer la communication entre les différents services pour répondre aux besoins en outillage.\n- Participer à l'élaboration de procédures visant à améliorer la gestion des stocks.\n- Participer à des audits et proposer des axes d'améliorations dans la gestion des stocks et approvisionnements.\n\nInformations complémentaires :\n\n- Permis B obligatoire (déplacement entre les sites des Mureaux et de Brognard).\n- Rémunération selon la grille de l'apprentissage.\n- Rythme d'alternance souhaité 3 jours entreprise / 2 jours formation.",
+      "target_diploma": {
+        "european": "6",
+        "label": "Licence, BUT, Licence Pro (Bac+3)"
+      },
+      "rome_codes": [
+        "I1304"
+      ],
+      "created_at": null,
+      "company_name": "GROUPEMENT D'EMPLOYEUR DYNAMIC SUD AISNE",
+      "address": "2 AVENUE ERNEST COUVRECELLE 02400 ETAMPES-SUR-MARNE",
+      "contract_type": [
+        "Apprentissage"
+      ],
+      "contract_start": "2026-12-16T09:25:01.427Z",
+      "apply_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b2258ed7fe9cac7248a7378/alternant-gestion-des-outillages-et-des-stocks-industriels-h-f",
+      "sector_id": "maintenance_industrielle",
+      "sector_label": "Maintenance industrielle"
     }
   ]
 }
