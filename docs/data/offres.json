@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:57:43.268832+00:00",
+  "generated_at": "2026-12-19T10:30:08.757092+00:00",
   "offres": [
     {
       "id": "demo-1",
@@ -40148,6 +40148,26 @@
       ],
       "contract_start": null,
       "apply_url": "https://www.meteojob.com/jobs/58745976?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
+      "sector_id": "maintenance_industrielle",
+      "sector_label": "Maintenance industrielle"
+    },
+    {
+      "id": "6b25be044a20adeb85490add",
+      "partner_label": "France Travail",
+      "title": "TECHNICIEN DE MAINTENANCE / ELECTROMECANICIEN (H/F)",
+      "description": "Le GEIQ Métallurgie Industrie HDF est un Groupement d'Employeurs composé de 50 entreprises industrielles. Notre mission est de vous embaucher et de vous accompagner jusqu'à l'emploi durable.\n\nNotre engagement envers vous :\n\n- Un service recrutement réactif et à l'écoute de votre projet professionnel,\n- Un suivi individuel et un parcours personnalisé de qualité afin de garantir votre réussite,\n- Une montée en compétence progressive,\n- Un emploi durable à la clef !\n\nNotre entreprise adhérente est spécialisée dans le secteur agro-alimentaire.\n\nRythme de travail : 4x8 de juin à novembre puis de jour le reste de l'année\n\nAvantages\n\n- Mutuelle\n\nMissions :\n\nL'électromécanicien / Technicien de Maintenance assure la maintenance préventive et curative des systèmes électriques et électromécaniques, selon vos habilitations, ainsi que des systèmes automatisés, de régulation et de leurs périphériques (cellules, capteurs, sondes.), conformément aux directives de votre responsable.\n\nÀ ce titre, vos missions principales seront les suivantes :\n\n- Réaliser en autonomie les diagnostics de pannes sur des équipements industriels pluri-techniques (mécaniques, électriques, automatismes, etc.) ;\n- Effectuer, le cas échéant, le câblage complet d'armoires électriques ;\n- Identifier les actions correctives à mettre en œuvre et assurer la résolution des dysfonctionnements ;\n- Mettre à jour les outils de suivi (GMAO, fiches d'intervention, rapports techniques) ;\n- Collaborer avec les différentes équipes afin de garantir le bon fonctionnement des installations ;\n- Proposer des améliorations visant à optimiser les performances de l'atelier.\n\nLe poste offre la possibilité d'évoluer ou d'intégrer directement le métier de Frigoriste. Vous serez amené à\n- Assurer la maintenance des installations de réfrigération industrielle (groupes froid, compresseurs, évaporateurs.).\n- Diagnostiquer les dysfonctionnements et intervenir pour garantir la continuité de la production.\n- Participer aux mises en service, réglages et améliorations des installations.\n- Appliquer les normes de sécurité et la réglementation liée aux fluides frigorigènes.\n- Développer une forte polyvalence technique au sein des équipes maintenance, production et énergie.\n\nProfil :\n\n- Vous êtes titulaire (ou en cours d'obtention) d'un Bac professionnel ou d'un BTS, ou vous justifiez d'une forte appétence pour les métiers techniques ;\n- Une première expérience en maintenance industrielle ou en électrotechnique serait un atout, sans être indispensable.\n\nVotre motivation et votre savoir-être seront avant tout les clés de votre réussite sur ce poste.",
+      "target_diploma": null,
+      "rome_codes": [
+        "I1309"
+      ],
+      "created_at": null,
+      "company_name": "GROUPEMENT EMPLOYEURS POUR INSERTION ET QUALIFICATION DS METIERS METALLURGIE",
+      "address": "59173 Renescure",
+      "contract_type": [
+        "Professionnalisation"
+      ],
+      "contract_start": null,
+      "apply_url": "https://careers.flatchr.io/fr/company/geiqmetallurgie/vacancy/xzbpjpoj4ow9y51y-electromecanicien-h-f/?source=3644",
       "sector_id": "maintenance_industrielle",
       "sector_label": "Maintenance industrielle"
     }
